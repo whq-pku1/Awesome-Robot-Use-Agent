@@ -18,7 +18,6 @@ Contributions and paper recommendations are welcome!
 - [Harnesses](#-harnesses)
 - [Post-training](#-post-training)
 - [Benchmarks and evaluation](#-benchmarks-and-evaluation)
-- [Contributing](#-contributing)
 
 ---
 
@@ -157,10 +156,6 @@ These resources support evaluation of the listed agents; they are not additional
 For fair comparisons, record **model/version, tool models, privileged information, training tasks, test split, retry/reset budget, simulator-step budget, wall-clock time, token cost, and success definition**. “Zero-shot” may refer to tasks, robot embodiments, or domains; specify which. For post-training, prefer matched **base → SFT → RL** comparisons within a paper.
 
 ---
-
-## 🤝 Contributing
-
-Please open an issue or pull request with a primary source, a short explanation of the VLM's control role, and the appropriate category or categories. See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion rules and table templates.
 
 ## 📄 License
 
