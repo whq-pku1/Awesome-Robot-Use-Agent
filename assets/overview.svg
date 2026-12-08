@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Robotic VLM — Harnesses and Post-Training</title>
+  <desc id="desc">The VLM is the main controller. A harness connects its decisions to tools and a robot. Observations and feedback close the control loop. A separate post-training loop improves VLM parameters using robot experience through SFT, OPD, or RL.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1200" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F9FF"/><stop offset="1" stop-color="#F2FAF7"/></linearGradient>
+    <linearGradient id="core" x1="188" y1="188" x2="296" y2="286" gradientUnits="userSpaceOnUse"><stop stop-color="#8B7BE8"/><stop offset="1" stop-color="#5544B7"/></linearGradient>
+    <linearGradient id="bridge" x1="434" y1="196" x2="754" y2="296" gradientUnits="userSpaceOnUse"><stop stop-color="#F0FAF6"/><stop offset="1" stop-color="#E3F4EE"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#CBD5E1" opacity=".36"/></pattern>
+    <marker id="greenArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#338976" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="purpleArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" stroke="#8A78C9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="538" rx="28" fill="url(#paper)" stroke="#E4E9EF"/>
+  <rect x="28" y="28" width="1144" height="484" rx="20" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="48" y="42" width="7" height="18" rx="3.5" fill="#6F5BC6"/>
+    <text x="68" y="56" fill="#6E7187" font-size="13" font-weight="700" letter-spacing="2.2">Awesome Robotic VLM</text>
+    <text x="48" y="112" fill="#232B45" font-size="38" font-weight="700" letter-spacing="-1.1">VLMs for Robot Control</text>
+    <text x="49" y="142" fill="#788195" font-size="17">Harnesses to Act. Post-Training to Improve.</text>
+
+    <!-- The decision-maker: a visual input aperture within a model chip. -->
+    <circle cx="244" cy="240" r="73" fill="#EDE9FA"/>
+    <rect x="198" y="194" width="92" height="92" rx="25" fill="url(#core)"/>
+    <g stroke="#A99BDB" stroke-width="3" stroke-linecap="round">
+      <path d="M220 183v-8m24 8v-8m24 8v-8M220 297v8m24-8v8m24-8v8M187 216h-8m8 24h-8m8 24h-8M301 216h8m-8 24h8m-8 24h8"/>
+    </g>
+    <path d="M213 240c9-13 19-19 31-19s22 6 31 19c-9 13-19 19-31 19s-22-6-31-19Z" stroke="#F8F6FF" stroke-width="2.7"/>
+    <circle cx="244" cy="240" r="9" fill="#F8F6FF"/>
+    <circle cx="248" cy="236" r="3" fill="#9989D8"/>
+    <text x="244" y="339" text-anchor="middle" font-size="23" font-weight="700" fill="#34304F">VLM</text>
+    <text x="244" y="362" text-anchor="middle" font-size="14" fill="#81839A">Decide &amp; Adapt</text>
+
+    <!-- Harness is the bridge, not a second decision-maker. -->
+    <path d="M327 240h101" stroke="#338976" stroke-width="2" marker-end="url(#greenArrow)"/>
+    <text x="379" y="222" text-anchor="middle" fill="#66867F" font-size="12">Decisions</text>
+    <rect x="443" y="192" width="308" height="104" rx="24" fill="url(#bridge)" stroke="#BDDCD0" stroke-width="1.5"/>
+    <g stroke="#348571" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m475 223-7 7 7 7m21-14 7 7-7 7m-10-16-5 20"/>
+    </g>
+    <text x="521" y="237" font-size="24" font-weight="700" fill="#286B5D">Harness</text>
+    <path d="M468 253h258" stroke="#C3DED3"/>
+    <text x="597" y="278" text-anchor="middle" font-size="14" fill="#608476">Code · Tools · Memory</text>
+    <text x="597" y="330" text-anchor="middle" font-size="13" fill="#84958F">Optional Tools: VLA / WAM / Perception</text>
+    <path d="M766 240h95" stroke="#338976" stroke-width="2" marker-end="url(#greenArrow)"/>
+    <text x="814" y="222" text-anchor="middle" fill="#66867F" font-size="12">Actions</text>
+
+    <!-- A simple articulated arm, with the task represented by one cube. -->
+    <circle cx="958" cy="240" r="73" fill="#E6F1F0"/>
+    <path d="M894 292h129" stroke="#C4D5D5" stroke-width="2" stroke-linecap="round"/>
+    <path d="M913 282v-15l-12-39 43-35 36 29" stroke="#334E5C" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m906 226 38-30 32 25" stroke="#88A9AE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="902" cy="228" r="11" fill="#F4FAF8" stroke="#334E5C" stroke-width="4"/>
+    <circle cx="944" cy="194" r="10" fill="#F4FAF8" stroke="#334E5C" stroke-width="4"/>
+    <circle cx="979" cy="222" r="7" fill="#9BC6BA" stroke="#334E5C" stroke-width="3"/>
+    <path d="m980 230-4 12 7 7m4-18 8 10-3 9" stroke="#334E5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="896" y="280" width="36" height="10" rx="4" fill="#334E5C"/>
+    <path d="m983 266 15-8 15 8-15 9-15-9Z" fill="#EBC996"/>
+    <path d="m983 266 15 9v16l-15-9v-16Z" fill="#DCAF76"/>
+    <path d="m998 275 15-9v16l-15 9v-16Z" fill="#F3DBB8"/>
+    <text x="958" y="339" text-anchor="middle" font-size="23" font-weight="700" fill="#334E5C">Robot</text>
+    <text x="958" y="362" text-anchor="middle" font-size="14" fill="#818E99">Sim or Real</text>
+
+    <!-- Immediate feedback closes the control loop. -->
+    <path d="M1045 270v102q0 24-24 24H156q-24 0-24-24V270q0-30 30-30h4" stroke="#78A99A" stroke-width="1.8" marker-end="url(#greenArrow)"/>
+    <rect x="467" y="382" width="260" height="28" rx="14" fill="#F1F8F6"/>
+    <text x="597" y="401" text-anchor="middle" fill="#658D80" font-size="14">Observations &amp; Feedback</text>
+
+    <!-- Parameter learning is a distinct, optional outer loop. -->
+    <path d="M1045 284h47v156q0 26-26 26H110q-26 0-26-26V252q0-36 36-36h46" stroke="#A190D0" stroke-width="1.8" stroke-dasharray="5 6" marker-end="url(#purpleArrow)"/>
+    <rect x="376" y="442" width="442" height="48" rx="24" fill="#EDE8F8" stroke="#DDD4EF"/>
+    <circle cx="403" cy="466" r="10" fill="#D9CFEF"/>
+    <path d="m399 466 3 3 5-6" stroke="#7E66B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="425" y="471" fill="#6E549F" font-size="16" font-weight="700">Post-Training</text>
+    <text x="553" y="471" fill="#8F7AAE" font-size="14">SFT + OPD + RL</text>
+  </g>
+</svg>
