@@ -12,7 +12,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 欢迎贡献和推荐论文！
 
-**最近整理：** 2026-12-08 · **收录范围：** 67 项独立工作／项目 · [English](README.md)
+**最近整理：** 2026-12-09 · **收录范围：** 68 项独立工作／项目 · [English](README.md)
 
 - [范围与分类](#-范围与分类)
 - [Harnesses](#-harnesses)
@@ -44,6 +44,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 | 论文／项目 | 来源 | 日期 | Harness 贡献／执行工具 | 资源 |
 |---|---|---|---|---|
+| [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | VLM 根据相机画面与执行反馈，通过持久 Python 会话选择感知与运动调用；专用 3D 定位与测量工具减轻空间计算负担；智能体决策延迟低于一秒，物理运动由机器人控制器执行 | [GitHub](https://github.com/roboterax/Fast-RUA) · [项目](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | 冻结的执行 VLM 结合预览反馈选择末端位姿、夹爪目标和观测时机；记忆智能体积累带条件的案例与证据，不更新模型参数 | [论文](https://arxiv.org/abs/2612.05284) |
 | [**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**](https://arxiv.org/abs/2611.40563) | arXiv | 2026-11 | 自适应执行监控、保留状态的控制交接，以及跨试次复用经验与工具 | [论文](https://arxiv.org/abs/2611.40563) |
 | [**PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents**](https://arxiv.org/abs/2611.33144) | arXiv | 2026-11 | **开发阶段 VLM 主控：** 编程智能体借助观测与执行反馈发现、验证和改进双手灵巧操作程序；部署时运行冻结程序，无需在线模型调用；不属于模型参数后训练 | [论文](https://arxiv.org/abs/2611.33144) |
@@ -109,6 +110,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 | 论文／项目 | 来源 | 日期 | 训练贡献 | 资源 |
 |---|---|---|---|---|
+| [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | 对主控 VLM 进行**简洁专家轨迹 SFT → 在线 GRPO**；SFT 联合训练机器人使用轨迹与通用 VQA，随后在 LIBERO 中通过多轮交互与终局任务完成奖励进行强化学习 | [GitHub](https://github.com/roboterax/Fast-RUA) · [项目](https://roboterax.github.io/Fast-RUA/) |
 | [**On-Policy Distillation for Compact VLM Planners in Physical Harnesses**](https://arxiv.org/abs/2612.03077) | arXiv | 2026-12 | 对 VLM 规划器进行 **SFT → OPD**；冻结教师在学生生成的交互历史上提供下一词元分布监督；感知、运动与 VLA 工具保持固定 | [论文](https://arxiv.org/abs/2612.03077) |
 | [**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning**](https://arxiv.org/abs/2612.04415) | arXiv | 2026-12 | 对高层 VLM 进行**轮次级 RL**；仅训练时使用的世界状态验证器，对固定符号技能、VLA 或 WAM 工具执行前后的规划提供奖励 | [项目](https://insync-robotics.github.io/) |
 | [**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**](https://arxiv.org/abs/2612.02557) | arXiv | 2026-12 | 对依据图像和机器人状态生成末端指令的 VLM 进行**仿真 RL**，使用进度奖励、树结构课程和上下文退火；4B 版本利用 27B 模型进行**轨迹蒸馏 SFT → RL** | [论文](https://arxiv.org/abs/2612.02557) |

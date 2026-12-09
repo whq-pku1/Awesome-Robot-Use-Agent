@@ -12,7 +12,7 @@ VLMs may generate **code, tool calls, explicit poses, or motion primitives**. VL
 
 Contributions and paper recommendations are welcome!
 
-**Last curated:** 2026-12-08 · **Coverage:** 67 distinct works/projects · [简体中文](README_CN.md)
+**Last curated:** 2026-12-09 · **Coverage:** 68 distinct works/projects · [简体中文](README_CN.md)
 
 - [Scope and taxonomy](#-scope-and-taxonomy)
 - [Harnesses](#-harnesses)
@@ -44,6 +44,7 @@ This is a curated list, not an exhaustive systematic review or a cross-paper lea
 
 | Paper / Project | Source | Date | Harness contribution / execution tools | Resources |
 |---|---|---|---|---|
+| [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | The VLM selects perception and motion calls through a persistent Python session using camera views and execution feedback; dedicated 3D localization and measurement tools reduce spatial computation; sub-second agent decision latency, with physical motion executed by the robot controller | [GitHub](https://github.com/roboterax/Fast-RUA) · [Project](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | A frozen execution VLM selects end-effector poses, gripper targets, and observation boundaries with preview feedback; a memory agent accumulates conditional cases and evidence without parameter updates | [Paper](https://arxiv.org/abs/2612.05284) |
 | [**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**](https://arxiv.org/abs/2611.40563) | arXiv | 2026-11 | Adaptive execution monitoring, state-preserving handoffs, and reusable lessons/tools across trials | [Paper](https://arxiv.org/abs/2611.40563) |
 | [**PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents**](https://arxiv.org/abs/2611.33144) | arXiv | 2026-11 | **Development-Time VLM Control:** coding agents use observations and execution feedback to discover, validate, and refine dexterous bimanual programs; deployment runs frozen code without online model calls; no model-parameter post-training | [Paper](https://arxiv.org/abs/2611.33144) |
@@ -109,6 +110,7 @@ Only parameter updates to the decision-making model qualify here. **SFT**, **dis
 
 | Paper / Project | Source | Date | Training contribution | Resources |
 |---|---|---|---|---|
+| [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | **Concise expert-trajectory SFT → online GRPO** of the controlling VLM; SFT co-trains robot-use traces with general VQA, followed by multi-turn LIBERO rollouts with terminal task-completion rewards | [GitHub](https://github.com/roboterax/Fast-RUA) · [Project](https://roboterax.github.io/Fast-RUA/) |
 | [**On-Policy Distillation for Compact VLM Planners in Physical Harnesses**](https://arxiv.org/abs/2612.03077) | arXiv | 2026-12 | **SFT → OPD** of the VLM planner; a frozen teacher supervises next-token distributions on student-generated interaction histories; perception, motion, and VLA tools stay fixed | [Paper](https://arxiv.org/abs/2612.03077) |
 | [**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning**](https://arxiv.org/abs/2612.04415) | arXiv | 2026-12 | **Turn-level RL** of the high-level VLM; a training-only world-state verifier rewards planning before and after execution by fixed symbolic, VLA, or WAM tools | [Project](https://insync-robotics.github.io/) |
 | [**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**](https://arxiv.org/abs/2612.02557) | arXiv | 2026-12 | **Simulation RL** of a VLM issuing end-effector commands from images and robot state, using progress rewards, a tree-structured curriculum, and context annealing; the 4B variant uses **trajectory-distillation SFT → RL** from the 27B model | [Paper](https://arxiv.org/abs/2612.02557) |
