@@ -12,12 +12,13 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 欢迎贡献和推荐论文！
 
-**最近整理：** 2026-12-09 · **收录范围：** 68 项独立工作／项目 · [English](README.md)
+**最近整理：** 2026-12-10 · **收录范围：** 69 项独立控制／后训练工作／项目 · [English](README.md)
 
 - [范围与分类](#-范围与分类)
 - [Harnesses](#-harnesses)
 - [后训练](#-后训练)
 - [基准与评测](#-基准与评测)
+- [环境合成](#-环境合成)
 
 ---
 
@@ -44,6 +45,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 | 论文／项目 | 来源 | 日期 | Harness 贡献／执行工具 | 资源 |
 |---|---|---|---|---|
+| [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | 技术报告 | 2026-12 | 沿用 PEAR 式视觉闭环，VLM 推理后输出末端位姿与夹爪指令，由逆运动学执行；结合自身 rollout 训练的 DFlash2、NVFP4 量化与双 GPU 解码 megakernel 加速推理。仿真成功率使用 BF16 模型，速度通过 2× B300 上的回合回放测量 | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [项目](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | VLM 根据相机画面与执行反馈，通过持久 Python 会话选择感知与运动调用；专用 3D 定位与测量工具减轻空间计算负担；智能体决策延迟低于一秒，物理运动由机器人控制器执行 | [GitHub](https://github.com/roboterax/Fast-RUA) · [项目](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | 冻结的执行 VLM 结合预览反馈选择末端位姿、夹爪目标和观测时机；记忆智能体积累带条件的案例与证据，不更新模型参数 | [论文](https://arxiv.org/abs/2612.05284) |
 | [**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**](https://arxiv.org/abs/2611.40563) | arXiv | 2026-11 | 自适应执行监控、保留状态的控制交接，以及跨试次复用经验与工具 | [论文](https://arxiv.org/abs/2611.40563) |
@@ -110,6 +112,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 | 论文／项目 | 来源 | 日期 | 训练贡献 | 资源 |
 |---|---|---|---|---|
+| [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | 技术报告 | 2026-12 | 在 LIBERO 与 RoboDojo 上，对 PEAR 初始化的主控 VLM 进行**长度感知、成功率门控的 GRPO／LoRA**；组内成功率足够时，更短的成功 rollout 获得更高奖励。另行训练草稿模型以支持推测解码 | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [项目](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | 对主控 VLM 进行**简洁专家轨迹 SFT → 在线 GRPO**；SFT 联合训练机器人使用轨迹与通用 VQA，随后在 LIBERO 中通过多轮交互与终局任务完成奖励进行强化学习 | [GitHub](https://github.com/roboterax/Fast-RUA) · [项目](https://roboterax.github.io/Fast-RUA/) |
 | [**On-Policy Distillation for Compact VLM Planners in Physical Harnesses**](https://arxiv.org/abs/2612.03077) | arXiv | 2026-12 | 对 VLM 规划器进行 **SFT → OPD**；冻结教师在学生生成的交互历史上提供下一词元分布监督；感知、运动与 VLA 工具保持固定 | [论文](https://arxiv.org/abs/2612.03077) |
 | [**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning**](https://arxiv.org/abs/2612.04415) | arXiv | 2026-12 | 对高层 VLM 进行**轮次级 RL**；仅训练时使用的世界状态验证器，对固定符号技能、VLA 或 WAM 工具执行前后的规划提供奖励 | [项目](https://insync-robotics.github.io/) |
@@ -144,18 +147,44 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 
 ## 🧪 基准与评测
 
-以下资源用于评测所列智能体，不作为额外的方法条目计数。
+以下资源用于评测所列智能体，不作为额外的方法条目计数。上方收录数量仅统计 Harnesses 与后训练两张表，并对跨表工作去重。
+
+### 面向智能体的基准与评测协议
+
+| 基准 | 需要关注的内容 | 资源 |
+|---|---|---|
+| **RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?** | 覆盖 38 个场景、四种机器人形态的 341 项任务；区分 239 个独立任务设置与 102 项跨形态任务。默认采用仅 RGB 的 ReAct 协议，另提供编程智能体协议；需报告工具配置、运动规划及推理时是否暂停仿真 | [项目](https://robowild.xlang.ai/) · [GitHub](https://github.com/xlang-ai/RoboWild) |
+| **RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents** | 五档难度共 100 个关卡，符号解需在 Isaac Sim 中物理回放验证；视觉移动操作考察线索搜索、记忆、跨房间依赖与不可逆错误。区分所有模型测试的 20 关子集与部分模型测试的完整套件 | [论文](https://arxiv.org/abs/2612.02012) · [项目](https://fudancvl.github.io/robotics/roboescape/) · [GitHub](https://github.com/FudanCVL/roboescape) |
+| **RoboUniverse-Verified** | 500 项经专家验证的留出任务，包括 200 项单臂与 300 项双臂任务。使用相机／本体感知工具，隐藏状态与验证器，单次尝试且不能重置或查询中间得分；需与 RoboUniverse-10K 训练集合区分 | [论文](https://arxiv.org/abs/2611.31002) · [项目](https://lab.einsia.ai/robo-universe/index.html) · [GitHub](https://github.com/Einsia/RoboUniverse-10K) |
+| **RoboWorld（Gym-Anything for Robotics）** | 25 种仿真，包含 25 个测试环境与 175 个训练环境，覆盖布料、液体等任务相关物理过程；区分仅相机／本体感知的智能体与使用特权状态的学习设置，以及部分奖励与任务成功率 | [论文](https://arxiv.org/abs/2610.40565) · [项目](https://gym-anything.github.io/robotics/) · [GitHub](https://github.com/gym-anything/robotics) |
+| **RoboDojo** | 智能体协议、长程行为、记忆与精度；进度得分与成功率的区别 | [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo) |
+| **RoboLab** | 跨任务评测与具体任务子集 | [GitHub](https://github.com/NVlabs/RoboLab) |
+| **CaP-Bench** | API 抽象层级、单／多轮执行与感知 grounding | [项目](https://capgym.github.io/) |
+
+### 智能体使用的通用操作基准
 
 | 基准 | 需要关注的内容 | 资源 |
 |---|---|---|
 | **LIBERO / LIBERO-Pro** | 任务套件、指令／布局扰动、训练重叠与 rollout 数量 | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) · [LIBERO-Pro](https://github.com/Zxy-MLlab/LIBERO-PRO) |
 | **RoboTwin 2.0** | 单／双臂配置及从干净场景到随机化场景的评测 | [GitHub](https://github.com/RoboTwin-Platform/RoboTwin) |
-| **RoboDojo** | 智能体协议、长程行为、记忆与精度；进度得分与成功率的区别 | [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo) |
-| **RoboLab** | 跨任务评测与具体任务子集 | [GitHub](https://github.com/NVlabs/RoboLab) |
 | **RoboCasa365** | 家庭操作与场景／任务泛化 | [GitHub](https://github.com/robocasa/robocasa) |
-| **CaP-Bench** | API 抽象层级、单／多轮执行与感知 grounding | [项目](https://capgym.github.io/) |
 
 为公平比较，应记录**模型／版本、工具模型、特权信息、训练任务、测试划分、重试／重置预算、仿真步数预算、实际耗时、token 成本与成功定义**。“零样本”可能针对任务、机器人形态或领域，需要明确说明。对于后训练，优先比较同一论文中设置一致的 **基础模型 → SFT → RL**。
+
+---
+
+## 🌍 环境合成
+
+以下工作面向 VLM 主导的机器人智能体构建可执行物理环境，包括场景、任务指令与结果检查。此基础设施索引独立于控制／后训练条目计数；仅合成环境并不代表对决策 VLM 进行了后训练。同一工作也可出现在方法表或基准表中。
+
+| 工作 | 日期 | 合成与验证方式 | 与机器人使用智能体的关系 | 资源 |
+|---|---|---|---|---|
+| **RoboEscape** | 2026-12 | 从目标反向构造，组合可复用机制与依赖关系；通过符号搜索、容量检查、审查和 Isaac Sim 参考控制器执行筛选房间 | 生成包含隐藏线索、干扰项与不可逆动作的长程评测关卡；接纳关卡均有已物理执行的参考解 | [论文](https://arxiv.org/abs/2612.02012) · [GitHub](https://github.com/FudanCVL/roboescape) |
+| **RoMA: VLM as Universal Robot Policy via Environment Scaling** | 2026-11 | 视觉编程智能体合成 5,000 个 SAPIEN 程序，包含初始场景、指令、目标状态、成功检查与近似失败反例；仿真测量与渲染反馈指导修订 | 直接使用合成环境对主控 VLM 进行 SFT 与 GRPO，研究环境规模与向未见仿真器、真实机器人的迁移 | [论文](https://arxiv.org/abs/2611.41797) · [项目](https://vlm-as-policy.github.io/RoMA/) |
+| **RoboUniverse-10K** | 2026-11 | 从真实机器人视频构建 10,807 个 Isaac Sim 环境，包含场景、参考控制器和验证器；独立 QA 检查源视频一致性、重置／回放及误判成功／失败 | 兼容 Harbor 的隔离环境支持视觉编程智能体交互；已展示利用教师轨迹对主控模型进行 SFT。支持 RL 的基础设施不代表已报告 RL 训练 | [论文](https://arxiv.org/abs/2611.31002) · [GitHub](https://github.com/Einsia/RoboUniverse-10K) |
+| **Gym-Anything for Robotics: Scaling Physical Simulations with Digital Agents** | 2026-10 | 编程智能体实现场景与任务相关物理过程；独立构建／审计循环检查物理证据、可解性、验证器、奖励及合法动作对仿真的利用漏洞 | 生成 RoboWorld，用于视觉编程智能体评测与上下文改进；代码策略生成的示范也用于训练下游 VLA，应与主控 VLM 后训练区分 | [论文](https://arxiv.org/abs/2610.40565) · [GitHub](https://github.com/gym-anything/robotics) |
+
+**相关基础工作（范围更宽）：** [RoboGen](https://proceedings.mlr.press/v235/wang24cc.html)、[GenSim2](https://gensim2.github.io/) 与 [AnyTask](https://anytask.rai-inst.com/) 为下游策略学习生成机器人任务、场景、监督或示范，提供了可借鉴的合成方法，但不能仅据此认定其训练了作为机器人主要控制主体的 VLM。[RoboCodeVerse](https://arxiv.org/abs/2612.10470) 等仅生成资产的工作提供物体，而非完整的机器人使用任务。
 
 ---
 

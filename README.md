@@ -12,12 +12,13 @@ VLMs may generate **code, tool calls, explicit poses, or motion primitives**. VL
 
 Contributions and paper recommendations are welcome!
 
-**Last curated:** 2026-12-09 · **Coverage:** 68 distinct works/projects · [简体中文](README_CN.md)
+**Last curated:** 2026-12-10 · **Coverage:** 69 distinct control/post-training works/projects · [简体中文](README_CN.md)
 
 - [Scope and taxonomy](#-scope-and-taxonomy)
 - [Harnesses](#-harnesses)
 - [Post-training](#-post-training)
 - [Benchmarks and evaluation](#-benchmarks-and-evaluation)
+- [Environment synthesis](#-environment-synthesis)
 
 ---
 
@@ -44,6 +45,7 @@ This is a curated list, not an exhaustive systematic review or a cross-paper lea
 
 | Paper / Project | Source | Date | Harness contribution / execution tools | Resources |
 |---|---|---|---|---|
+| [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | Technical report | 2026-12 | A PEAR-style visual loop lets the VLM reason and output end-effector poses and gripper commands through inverse kinematics; rollout-trained DFlash2, NVFP4 quantization, and a two-GPU decode megakernel accelerate serving. Simulation success uses BF16; speed is measured by episode replay on 2× B300 | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [Project](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | The VLM selects perception and motion calls through a persistent Python session using camera views and execution feedback; dedicated 3D localization and measurement tools reduce spatial computation; sub-second agent decision latency, with physical motion executed by the robot controller | [GitHub](https://github.com/roboterax/Fast-RUA) · [Project](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | A frozen execution VLM selects end-effector poses, gripper targets, and observation boundaries with preview feedback; a memory agent accumulates conditional cases and evidence without parameter updates | [Paper](https://arxiv.org/abs/2612.05284) |
 | [**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**](https://arxiv.org/abs/2611.40563) | arXiv | 2026-11 | Adaptive execution monitoring, state-preserving handoffs, and reusable lessons/tools across trials | [Paper](https://arxiv.org/abs/2611.40563) |
@@ -110,6 +112,7 @@ Only parameter updates to the decision-making model qualify here. **SFT**, **dis
 
 | Paper / Project | Source | Date | Training contribution | Resources |
 |---|---|---|---|---|
+| [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | Technical report | 2026-12 | **Length-aware, success-gated GRPO / LoRA** of the PEAR-initialized controlling VLM on LIBERO and RoboDojo; shorter successful rollouts receive higher rewards once group success is sufficient. Separate drafter training supports speculative decoding | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [Project](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | **Concise expert-trajectory SFT → online GRPO** of the controlling VLM; SFT co-trains robot-use traces with general VQA, followed by multi-turn LIBERO rollouts with terminal task-completion rewards | [GitHub](https://github.com/roboterax/Fast-RUA) · [Project](https://roboterax.github.io/Fast-RUA/) |
 | [**On-Policy Distillation for Compact VLM Planners in Physical Harnesses**](https://arxiv.org/abs/2612.03077) | arXiv | 2026-12 | **SFT → OPD** of the VLM planner; a frozen teacher supervises next-token distributions on student-generated interaction histories; perception, motion, and VLA tools stay fixed | [Paper](https://arxiv.org/abs/2612.03077) |
 | [**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning**](https://arxiv.org/abs/2612.04415) | arXiv | 2026-12 | **Turn-level RL** of the high-level VLM; a training-only world-state verifier rewards planning before and after execution by fixed symbolic, VLA, or WAM tools | [Project](https://insync-robotics.github.io/) |
@@ -144,18 +147,44 @@ Only parameter updates to the decision-making model qualify here. **SFT**, **dis
 
 ## 🧪 Benchmarks and Evaluation
 
-These resources support evaluation of the listed agents; they are not additional method entries.
+These resources support evaluation of the listed agents; they are not additional method entries. The coverage count above refers to the Harnesses and Post-Training tables, deduplicated across both.
+
+### Agent-Oriented Benchmarks and Protocols
+
+| Benchmark | What to inspect | Resources |
+|---|---|---|
+| **RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?** | 341 tasks across 38 scenes and four embodiments; distinguish 239 unique task setups from 102 cross-embodiment tasks. Default RGB-only ReAct and a separate coding-agent protocol; report tool profile, motion planning, and whether simulation pauses during reasoning | [Project](https://robowild.xlang.ai/) · [GitHub](https://github.com/xlang-ai/RoboWild) |
+| **RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents** | 100 levels across five tiers, with symbolic solutions physically replayed in Isaac Sim; visual mobile manipulation tests clue search, memory, cross-room dependencies, and irreversible mistakes. Distinguish the 20-level all-model subset from the full-suite subset | [Paper](https://arxiv.org/abs/2612.02012) · [Project](https://fudancvl.github.io/robotics/roboescape/) · [GitHub](https://github.com/FudanCVL/roboescape) |
+| **RoboUniverse-Verified** | 500 expert-verified held-out tasks: 200 single-arm and 300 dual-arm. Camera/proprioception tools, hidden state and verifiers, one attempt without reset or intermediate scores; distinguish this test suite from the RoboUniverse-10K training collection | [Paper](https://arxiv.org/abs/2611.31002) · [Project](https://lab.einsia.ai/robo-universe/index.html) · [GitHub](https://github.com/Einsia/RoboUniverse-10K) |
+| **RoboWorld (Gym-Anything for Robotics)** | 25 simulations with 25 test and 175 training environments, including cloth, liquids, and other task-specific physics; distinguish camera/proprioception-only agents from privileged-state learning settings, and partial reward from task success | [Paper](https://arxiv.org/abs/2610.40565) · [Project](https://gym-anything.github.io/robotics/) · [GitHub](https://github.com/gym-anything/robotics) |
+| **RoboDojo** | Agent protocol, long-horizon behavior, memory and precision; progress score versus success | [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo) |
+| **RoboLab** | Cross-task evaluation and exact task subsets | [GitHub](https://github.com/NVlabs/RoboLab) |
+| **CaP-Bench** | API abstraction, single-/multi-turn execution, and perceptual grounding | [Project](https://capgym.github.io/) |
+
+### General Manipulation Benchmarks Used by Agents
 
 | Benchmark | What to inspect | Resources |
 |---|---|---|
 | **LIBERO / LIBERO-Pro** | Task suites, instruction/layout perturbations, training overlap, and rollout counts | [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) · [LIBERO-Pro](https://github.com/Zxy-MLlab/LIBERO-PRO) |
 | **RoboTwin 2.0** | Single-/dual-arm configurations and clean-to-randomized evaluation | [GitHub](https://github.com/RoboTwin-Platform/RoboTwin) |
-| **RoboDojo** | Agent protocol, long-horizon behavior, memory and precision; progress score versus success | [GitHub](https://github.com/RoboDojo-Benchmark/RoboDojo) |
-| **RoboLab** | Cross-task evaluation and exact task subsets | [GitHub](https://github.com/NVlabs/RoboLab) |
 | **RoboCasa365** | Household manipulation and scene/task generalization | [GitHub](https://github.com/robocasa/robocasa) |
-| **CaP-Bench** | API abstraction, single-/multi-turn execution, and perceptual grounding | [Project](https://capgym.github.io/) |
 
 For fair comparisons, record **model/version, tool models, privileged information, training tasks, test split, retry/reset budget, simulator-step budget, wall-clock time, token cost, and success definition**. “Zero-shot” may refer to tasks, robot embodiments, or domains; specify which. For post-training, prefer matched **base → SFT → RL** comparisons within a paper.
+
+---
+
+## 🌍 Environment Synthesis
+
+These works construct executable physical environments for VLM-led robot agents, including scenes, task instructions, and outcome checks. This infrastructure index is separate from the control/post-training count; synthesis alone does not establish post-training of a decision-making VLM. A work may also appear in the method or benchmark tables.
+
+| Work | Date | Synthesis and verification | Connection to robot-use agents | Resources |
+|---|---|---|---|---|
+| **RoboEscape** | 2026-12 | Backward construction composes reusable mechanisms and dependencies; symbolic search, capacity checks, review, and reference-controller execution in Isaac Sim filter candidate rooms | Generates long-horizon evaluation levels with hidden clues, decoys, and irreversible actions; accepted levels have a physically executed reference solution | [Paper](https://arxiv.org/abs/2612.02012) · [GitHub](https://github.com/FudanCVL/roboescape) |
+| **RoMA: VLM as Universal Robot Policy via Environment Scaling** | 2026-11 | A visual coding agent synthesizes 5,000 SAPIEN programs with initial scenes, instructions, goal states, success checks, and near-miss counterexamples; simulator measurements and renders guide revision | Directly uses synthesized environments for SFT and GRPO of the controlling VLM; studies environment scaling and transfer to unseen simulators and real robots | [Paper](https://arxiv.org/abs/2611.41797) · [Project](https://vlm-as-policy.github.io/RoMA/) |
+| **RoboUniverse-10K** | 2026-11 | Real robot videos become 10,807 Isaac Sim environments with scenes, reference controllers, and verifiers; independent QA checks source fidelity, reset/replay, and false passes/fails | Harbor-compatible isolated environments support visual coding-agent rollouts; demonstrated teacher-trajectory SFT of the controlling model. RL-ready infrastructure does not imply reported RL training | [Paper](https://arxiv.org/abs/2611.31002) · [GitHub](https://github.com/Einsia/RoboUniverse-10K) |
+| **Gym-Anything for Robotics: Scaling Physical Simulations with Digital Agents** | 2026-10 | Coding agents implement scenes and task-specific physics; independent creation/audit loops inspect physical evidence, solvability, verifiers, rewards, and legal-action exploits | Produces RoboWorld for visual coding-agent evaluation and in-context improvement; code-policy demonstrations also train downstream VLAs, which is distinct from main-VLM post-training | [Paper](https://arxiv.org/abs/2610.40565) · [GitHub](https://github.com/gym-anything/robotics) |
+
+**Related foundations (broader scope):** [RoboGen](https://proceedings.mlr.press/v235/wang24cc.html), [GenSim2](https://gensim2.github.io/), and [AnyTask](https://anytask.rai-inst.com/) generate robot tasks, scenes, supervision, or demonstrations for downstream policy learning. They provide relevant synthesis methods, but this alone is not evidence of training a VLM as the primary robot controller. Asset-only generation, such as [RoboCodeVerse](https://arxiv.org/abs/2612.10470), supplies objects rather than complete robot-use tasks.
 
 ---
 
