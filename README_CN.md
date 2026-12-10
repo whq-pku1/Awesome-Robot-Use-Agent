@@ -4,15 +4,15 @@
   <img src="assets/overview.svg" width="100%" alt="VLM 通过 harness 和可选工具模型控制机器人；机器人交互经验用于模型后训练。">
 </p>
 
-<p align="center"><strong>面向 VLM 机器人控制的 Harness 与后训练</strong></p>
+<p align="center"><strong>用视觉语言模型作为智能体控制机器人</strong></p>
 
-一份以**视觉语言模型（VLM）为机器人主要决策与控制主体**的**精选**工作列表，涵盖使模型能够执行操作的系统，以及提升模型能力的训练方法。
+本项目关注一类**机器人使用智能体（Robot-Use Agent，RUA）**：由**视觉语言模型（VLM）决定机器人如何行动**。例如，夹爪闭合后，模型可以查看腕部相机画面，决定抬起物体还是换个位置重新抓取。我们也收录开发阶段的主控方式：模型根据执行时的视觉反馈编写、测试和修正机器人程序，随后将程序部署到机器人上。
 
-VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许将 VLA 策略、世界动作模型（WAM）、抓取模型、分割模型、运动规划器和传统控制器作为由 VLM 调度的从属工具。核心判断标准是：**是否由 VLM 主导机器人行为决策或基于反馈的程序开发，其他模型作为从属工具**。
+VLM 可以给出位姿或运动原语、编写代码，也可以把具体步骤交给 VLA 策略、世界动作模型、感知模型或运动规划器。两张方法表分别关注连接模型决策与机器人执行的 **Harness**，以及利用机器人经验改进决策模型的**后训练**。后续章节整理智能体评测基准，以及用于训练或评测的环境合成方法。
 
 欢迎贡献和推荐论文！
 
-**最近整理：** 2026-12-10 · **收录范围：** 69 项独立控制／后训练工作／项目 · [English](README.md)
+**最近整理：** 2026-12-10 · **收录范围：** 76 项独立控制／后训练工作／项目 · [English](README.md)
 
 - [范围与分类](#-范围与分类)
 - [Harnesses](#-harnesses)
@@ -48,6 +48,8 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | 技术报告 | 2026-12 | 沿用 PEAR 式视觉闭环，VLM 推理后输出末端位姿与夹爪指令，由逆运动学执行；结合自身 rollout 训练的 DFlash2、NVFP4 量化与双 GPU 解码 megakernel 加速推理。仿真成功率使用 BF16 模型，速度通过 2× B300 上的回合回放测量 | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [项目](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | VLM 根据相机画面与执行反馈，通过持久 Python 会话选择感知与运动调用；专用 3D 定位与测量工具减轻空间计算负担；智能体决策延迟低于一秒，物理运动由机器人控制器执行 | [GitHub](https://github.com/roboterax/Fast-RUA) · [项目](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | 冻结的执行 VLM 结合预览反馈选择末端位姿、夹爪目标和观测时机；记忆智能体积累带条件的案例与证据，不更新模型参数 | [论文](https://arxiv.org/abs/2612.05284) |
+| [**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**](https://arxiv.org/abs/2612.13193) | arXiv | 2026-12 | 智能体根据执行反馈修订指令和工具，将感知、运动与失败恢复流程整理成可跨任务调用的技能。适配新任务时更新策略说明，模型权重保持固定。 | [全文](https://arxiv.org/html/2612.13193v1) |
+| [**Kinex: One Self-Improving Agent for Every Robot**](https://arxiv.org/abs/2612.12448) | arXiv | 2026-12 | 视觉智能体查看相机画面，通过异步 Python 程序操作 ROS 2 设备。它可以生成独立执行的任务程序，也可以积累由智能体在运行时选择的技能。 | [全文](https://arxiv.org/html/2612.12448v1) |
 | [**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**](https://arxiv.org/abs/2611.40563) | arXiv | 2026-11 | 自适应执行监控、保留状态的控制交接，以及跨试次复用经验与工具 | [论文](https://arxiv.org/abs/2611.40563) |
 | [**PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents**](https://arxiv.org/abs/2611.33144) | arXiv | 2026-11 | **开发阶段 VLM 主控：** 编程智能体借助观测与执行反馈发现、验证和改进双手灵巧操作程序；部署时运行冻结程序，无需在线模型调用；不属于模型参数后训练 | [论文](https://arxiv.org/abs/2611.33144) |
 | [**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**](https://arxiv.org/abs/2611.32016) | arXiv | 2026-11 | LiteHarness：结合紧凑分层记忆的感知／规划／控制工具 | [GitHub](https://github.com/aim-uofa/RoboHarness-RL) · [项目](https://aim-uofa.github.io/RoboHarness-RL/) |
@@ -61,6 +63,8 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling**](https://arxiv.org/abs/2611.40946) | arXiv | 2026-11 | VLM 在机器人运动期间调度技能，利用待完成回执、条件后续调用、新观测和技能中途打断作出决策；VLA 与运动技能作为执行工具 | [论文](https://arxiv.org/abs/2611.40946) |
 | [**Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery**](https://arxiv.org/abs/2611.33560) | arXiv | 2026-11 | **开发阶段 VLM 主控：** 冻结的视觉编程智能体根据执行证据修复程序并验证可复用技能，调用 SAM 3、Contact-GraspNet 和 cuRobo 工具；留出种子上评测选定程序，不代表持续在线 VLM 主控或模型参数后训练 | [论文](https://arxiv.org/abs/2611.33560) |
 | [**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**](https://arxiv.org/abs/2611.26196) | arXiv | 2026-11 | 统一的先思考后编码接口使 VLM 能够安排观测并执行 Python，使用原始图像和七维末端控制；无需学习得到的动作解码器或高层操作原语 | [论文](https://arxiv.org/abs/2611.26196) |
+| [**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**](https://arxiv.org/abs/2611.31002) | arXiv | 2026-11 | 编程智能体读取相机图像与关节状态，通过 Python 发送单步动作或动作序列。独立验证器在回合结束后评分。 | [GitHub](https://github.com/Einsia/RoboUniverse-10K) |
+| [**Democratizing Robot-Use Agents: A Unified Harness with Open Models**](https://arxiv.org/abs/2611.01560) | arXiv | 2026-11 | uni-robot-agent 将图像与采集时的相机标定、机器人状态绑定。开放权重 VLM 据此定位目标、编写几何计算代码，并在仿真和实机中指挥操作。 | [GitHub](https://github.com/Open-RUA/uni-robot-agent) |
 | [**CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic**](https://arxiv.org/abs/2610.40799) | arXiv | 2026-10 | 低层感知、几何、带保护的运动与执行回执；无需 VLA 技能 | [项目](https://waltstephen.github.io/captain/) |
 | [**ORA: Open Robot-Use Agents**](https://github.com/fast-rua/ORA) | 项目 | 2026-10 | 工具／代码运行时；使用 SAM 3、Contact-GraspNet 和 cuRobo 工具；无需 VLA。10 月发布预览版，11 月发布 v0.1 | [GitHub](https://github.com/fast-rua/ORA) · [文档](https://fastrua.ai/ora/docs/) |
 | [**PyRUA-Lean: Fewer Tokens, Better Action**](https://arxiv.org/abs/2610.01939) | arXiv | 2026-10 | Python 代码单元组合原语，支持局部检查／重试与选择性观测；部分配置使用 VLA 工具 | [论文](https://arxiv.org/abs/2610.01939) |
@@ -69,6 +73,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation (SERA)**](https://arxiv.org/abs/2610.29560) | arXiv | 2026-10 | VLM 根据近期图像、任务历史和执行反馈，为固定 VLA 执行器选择指令；基于交互轨迹的自演化修订上下文与规划规则，而非 VLM 权重 | [论文](https://arxiv.org/abs/2610.29560) |
 | [**ChunkAct: Action Chunking for Agentic Robotics**](https://arxiv.org/abs/2610.18874) | arXiv | 2026-10 | 将记忆编译为由感知、解析运动和冻结 VLA 调用组成的可复用动作块；视觉规划器选择动作块，并通过重新观察、重新定位或选择替代动作处理带类型的失败反馈；不更新权重 | [论文](https://arxiv.org/abs/2610.18874) |
 | [**Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics (ZAP)**](https://arxiv.org/abs/2610.35817) | arXiv | 2026-10 | VLM 通过仿真与真实机器人共享的工具接口直接选择末端位姿；视觉观测和执行反馈指导后续运动，无需学习得到的动作策略或抓取生成器 | [论文](https://arxiv.org/abs/2610.35817) |
+| [**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**](https://arxiv.org/abs/2610.02459) | arXiv | 2026-10 | 视觉编程智能体通过机器人原生接口按需获取相机画面，编写测量与运动代码，再根据腕部相机图像和夹爪反馈检查抓取结果或重试。 | [全文](https://arxiv.org/html/2610.02459v1) |
 | [**RoboICL: Embodied In-Context Learning with GPT-6 Astra**](https://arxiv.org/abs/2609.34261) | arXiv | 2026-09 | 演示上下文与锚定交互记忆；无需机器人专用参数更新或学习得到的 VLA | [GitHub](https://github.com/Mosi-AI/RoboICL) |
 | [**World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal**](https://arxiv.org/abs/2609.29964) | arXiv | 2026-09 | 主 VLM 通过以接触位置为中心的视图、可编辑动作预演和视觉纠偏操控原语；Imagination 与 Skill 智能体提供工具支持 | [论文](https://arxiv.org/abs/2609.29964) |
 | [**RoboHarness: Minimal Coding Harness, General Robot Agents**](https://arxiv.org/abs/2610.14018) | arXiv | 2026-09 | VLM 编程智能体读取视觉观测、编辑工作空间中的工具，并通过最小关节级接口监督异步机器人程序 | [论文](https://arxiv.org/abs/2610.14018) |
@@ -77,6 +82,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation**](https://arxiv.org/abs/2609.29389) | arXiv | 2026-09 | VLM 借助标定深度、持久锚点、几何测量和抓取候选选择感知与运动工具，并依据执行回执决定下一步动作 | [项目](https://robo-harness.github.io/k1/) · [GitHub](https://github.com/Robo-Harness/k1) |
 | [**Transferring the Intelligence of VLMs to Robotic Control (RoboDawn)**](https://arxiv.org/abs/2609.22966) | arXiv | 2026-09 | 冻结 VLM 根据视觉观测与上下文演示选择离散平移、旋转和夹爪动作；确定性接口执行这些动作，无需模型微调 | [项目](https://robodawn.top/) · [GitHub](https://github.com/Hugo-AGI/RoboDawn) |
 | [**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**](https://arxiv.org/abs/2609.37583) | arXiv | 2026-09 | VLM 选择任务策略与相对物体的动作策略，再调用抓取、放置和接触工具；物理反馈推动跨回合任务／动作知识演化，不更新 VLM 参数 | [论文](https://arxiv.org/abs/2609.37583) |
+| [**An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond (RoboProbe)**](https://arxiv.org/abs/2609.24170) | arXiv | 2026-09 | 在末端控制设置中，VLM 根据 RGB 图像、任务指令和实测机器人状态选择运动目标，执行接口校验指令并规划运动。 | [项目](https://roboprobe.org/) |
 | [**VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation**](https://arxiv.org/abs/2608.16978) | arXiv | 2026-08 | 冻结 VLM 根据多视角 RGB、本体感知和状态变化反复改写 Python 控制代码；跨回合积累可复用控制模块 | [论文](https://arxiv.org/abs/2608.16978) |
 | [**Teach and Grow: An Agent-Centered Architecture for General Robot Learning**](https://arxiv.org/abs/2608.17209) | arXiv | 2026-08 | 冻结 VLM 从演示提炼 SkillBlocks，对工具进行落地与组合，检查实际效果并修复执行；学习更新显式技能与记忆，而非 VLM 参数 | [项目](https://tgl.changnie.top/) |
 | [**Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents**](https://arxiv.org/abs/2607.08448) | arXiv | 2026-07 | 将冻结 VLA 作为可重试的接触密集操作原语，与解析原语和记忆结合 | [文档](https://rpent.readthedocs.io/en/latest/rst_source/awesome_works/harnessvla.html) |
@@ -103,6 +109,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**PIVOT: Iterative Visual Prompting Elicits Actionable Knowledge for VLMs**](https://arxiv.org/abs/2402.07872) | arXiv | 2024-02 | VLM 选择并迭代细化绘制在图像上的候选动作，通过视觉动作接口实现零样本导航与操作 | [项目](https://pivot-prompt.github.io/) |
 | [**RoboCodeX: Multimodal Code Generation for Robotic Behavior Synthesis**](https://arxiv.org/abs/2402.16117) | ICML 2024 | 2024-02 | **计划／约束合成：** 多模态模型将图像与指令转换为以物体为中心的子任务、物理约束和机器人程序；抓取与运动规划工具实现生成的行为；不据此声称 VLM 在执行期间持续重规划 | [GitHub](https://github.com/RoboCodeX-source/RoboCodeX_code) |
 | [**Look Before You Leap: Unveiling the Power of GPT-4V in Robotic Vision-Language Planning (ViLa)**](https://arxiv.org/abs/2311.17842) | arXiv | 2023-11 | GPT-4V 直接结合场景图像、目标和视觉反馈，为长时程机器人操作选择可执行步骤 | [项目](https://robot-vila.github.io/) |
+| [**PaLM-E: An Embodied Multimodal Language Model**](https://arxiv.org/abs/2303.03378) | ICML 2023 | 2023-03 | 在机器人规划实验中，PaLM-E 根据步骤之间的相机反馈，向底层技能逐步下达语言指令，完成从抽屉取物、积木分类等任务。 | [项目](https://palm-e.github.io/) |
 
 ---
 
@@ -125,6 +132,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**](https://arxiv.org/abs/2611.08039) | arXiv | 2026-11 | 利用五项基础任务的教师轨迹，对控制 VLM 进行 **SFT／教师轨迹蒸馏**；学习得到的跟踪器执行其全身指令 | [项目](https://hitch.axell.top/) |
 | [**RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling**](https://arxiv.org/abs/2611.40946) | arXiv | 2026-11 | 对本地 9B VLM 规划器进行 **SFT → 延迟对齐 DAgger → 成功轨迹微调**；在学生决策时刻暂停其交互历史并收集教师标签，视觉编码器保持冻结 | [论文](https://arxiv.org/abs/2611.40946) |
 | [**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**](https://arxiv.org/abs/2611.26196) | arXiv | 2026-11 | 对 9B VLM 进行**黑盒教师轨迹蒸馏／SFT → 在线组相对 RL**，同时更新视觉和语言组件；成功奖励惩罚学生生成代码回合中的运行时错误 | [论文](https://arxiv.org/abs/2611.26196) |
+| [**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**](https://arxiv.org/abs/2611.31002) | arXiv | 2026-11 | 使用约 1.7 万条教师多轮交互轨迹，对在仿真中观察并执行动作的编程智能体进行**全参数监督微调**。 | [GitHub](https://github.com/Einsia/RoboUniverse-10K) |
 | [**CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic**](https://arxiv.org/abs/2610.40799) | arXiv | 2026-10 | **SFT → 多轮 RL**；仅在训练时使用的物理 critic 利用仿真器特权状态为每次请求分配信用 | [项目](https://waltstephen.github.io/captain/) |
 | [**AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics**](https://arxiv.org/abs/2610.28589) | arXiv | 2026-10 | 跨 VLA 技能与代码生成 harness 对规划器进行 **SFT → 多轮 RL**；执行组件保持固定 | [GitHub](https://github.com/xinxinliu-ai/AgenticRoboRL) · [项目](https://xinxinliu-ai.github.io/AgenticRoboRL/) |
 | [**PyRUA-Lean: Fewer Tokens, Better Action**](https://arxiv.org/abs/2610.01939) | arXiv | 2026-10 | 对 PyRUA-Lean Coder v0.1-4B 进行 **GRPO** 训练；已验证的训练配置包含原语和 VLA 工具，不能据此前沿模型的无 VLA 实验推断该小模型也具备无 VLA 能力 | [论文](https://arxiv.org/abs/2610.01939) |
@@ -142,6 +150,7 @@ VLM 可以生成**代码、工具调用、显式位姿或运动原语**。允许
 | [**Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics**](https://arxiv.org/abs/2506.00070) | NeurIPS 2025 | 2025-05 | 使用从演示构建的航点、状态和运动多项选择问答奖励进行 **GRPO**；训练后的 VLM 直接生成动作以完成仿真闭环操作，训练过程不涉及在线机器人 RL | [论文](https://arxiv.org/abs/2506.00070) |
 | [**Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models**](https://arxiv.org/abs/2502.19417) | arXiv | 2025-02 | 使用合成指令／反馈样例对高层 VLM 进行 **SFT**；它理解观测与用户干预，再向低层 π0 策略下达子任务指令 | [项目](https://www.pi.website/research/hirobot) |
 | [**RoboCodeX: Multimodal Code Generation for Robotic Behavior Synthesis**](https://arxiv.org/abs/2402.16117) | ICML 2024 | 2024-02 | **计划／约束合成：** 多模态预训练后，利用筛选出的成功机器人程序进行**迭代 SFT**；更新的是生成机器人行为的模型，而非下游动作策略 | [GitHub](https://github.com/RoboCodeX-source/RoboCodeX_code) |
+| [**PaLM-E: An Embodied Multimodal Language Model**](https://arxiv.org/abs/2303.03378) | ICML 2023 | 2023-03 | 通过**多任务监督训练**，利用机器人分步计划及视觉、语言数据适配预训练组件，使规划模型能根据机器人观测生成下一条语言指令。 | [项目](https://palm-e.github.io/) |
 
 ---
 
