@@ -1,4 +1,4 @@
-# Awesome Robotic VLM
+# Awesome Robot-Use Agent
 
 <p align="center">
   <img src="assets/overview.svg" width="100%" alt="A VLM controls a robot through a harness and optional tool models; robot experience supports model post-training.">

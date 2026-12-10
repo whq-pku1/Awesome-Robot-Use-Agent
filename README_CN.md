@@ -1,4 +1,4 @@
-# Awesome Robotic VLM
+# Awesome Robot-Use Agent
 
 <p align="center">
   <img src="assets/overview.svg" width="100%" alt="VLM 通过 harness 和可选工具模型控制机器人；机器人交互经验用于模型后训练。">
