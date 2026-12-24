@@ -12,7 +12,7 @@ VLM 可以给出位姿或运动原语、编写代码，也可以把具体步骤�
 
 欢迎贡献和推荐论文！
 
-**最近整理：** 2026-12-10 · **收录范围：** 76 项独立控制／后训练工作／项目 · [English](README.md)
+**最近整理：** 2026-12-10 · **收录范围：** 77 项独立控制／后训练工作／项目 · [English](README.md)
 
 - [范围与分类](#-范围与分类)
 - [Harnesses](#-harnesses)
@@ -45,6 +45,7 @@ VLM 可以给出位姿或运动原语、编写代码，也可以把具体步骤�
 
 | 论文／项目 | 来源 | 日期 | Harness 贡献／执行工具 | 资源 |
 |---|---|---|---|---|
+| [**StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents**](https://arxiv.org/abs/2612.37232) | arXiv | 2026-12 | 全双工模型接收机械臂实时画面与语音更正，在机械臂运动过程中给出目标位置；可达性控制器保留同一段运动仍能完成的最可能请求集合。在仿真 Fetch 机械臂上评测，其分离定律在七种机械臂上验证 | [GitHub](https://github.com/mikamikasuki/StreamingRUA) |
 | [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | 技术报告 | 2026-12 | 沿用 PEAR 式视觉闭环，VLM 推理后输出末端位姿与夹爪指令，由逆运动学执行；结合自身 rollout 训练的 DFlash2、NVFP4 量化与双 GPU 解码 megakernel 加速推理。仿真成功率使用 BF16 模型，速度通过 2× B300 上的回合回放测量 | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [项目](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | VLM 根据相机画面与执行反馈，通过持久 Python 会话选择感知与运动调用；专用 3D 定位与测量工具减轻空间计算负担；智能体决策延迟低于一秒，物理运动由机器人控制器执行 | [GitHub](https://github.com/roboterax/Fast-RUA) · [项目](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | 冻结的执行 VLM 结合预览反馈选择末端位姿、夹爪目标和观测时机；记忆智能体积累带条件的案例与证据，不更新模型参数 | [论文](https://arxiv.org/abs/2612.05284) |
