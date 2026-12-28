@@ -12,7 +12,7 @@ The VLM can issue poses and motion primitives, write code, or delegate steps to 
 
 Contributions and paper recommendations are welcome!
 
-**Last curated:** 2026-12-10 · **Coverage:** 76 distinct control/post-training works/projects · [简体中文](README_CN.md)
+**Last curated:** 2026-12-10 · **Coverage:** 77 distinct control/post-training works/projects · [简体中文](README_CN.md)
 
 - [Scope and taxonomy](#-scope-and-taxonomy)
 - [Harnesses](#-harnesses)
@@ -45,6 +45,7 @@ This is a curated list, not an exhaustive systematic review or a cross-paper lea
 
 | Paper / Project | Source | Date | Harness contribution / execution tools | Resources |
 |---|---|---|---|---|
+| [**StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents**](https://arxiv.org/abs/2612.37232) | arXiv | 2026-12 | A full-duplex model watches live images of the arm, hears spoken corrections, and names the requested site while the arm is moving; a reachability controller keeps the most probable set of requests that one motion can still serve. Evaluated in simulation on a Fetch arm, with the underlying separation law tested on seven arms | [GitHub](https://github.com/mikamikasuki/StreamingRUA) |
 | [**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) | Technical report | 2026-12 | A PEAR-style visual loop lets the VLM reason and output end-effector poses and gripper commands through inverse kinematics; rollout-trained DFlash2, NVFP4 quantization, and a two-GPU decode megakernel accelerate serving. Simulation success uses BF16; speed is measured by episode replay on 2× B300 | [GitHub](https://github.com/xiyuanyang45/FlashRobo) · [Project](https://xiyuanyang45.github.io/FlashRobo/) |
 | [**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**](https://arxiv.org/abs/2612.06021) | arXiv | 2026-12 | The VLM selects perception and motion calls through a persistent Python session using camera views and execution feedback; dedicated 3D localization and measurement tools reduce spatial computation; sub-second agent decision latency, with physical motion executed by the robot controller | [GitHub](https://github.com/roboterax/Fast-RUA) · [Project](https://roboterax.github.io/Fast-RUA/) |
 | [**Robots Should Not Start Over (SnowBall)**](https://arxiv.org/abs/2612.05284) | arXiv | 2026-12 | A frozen execution VLM selects end-effector poses, gripper targets, and observation boundaries with preview feedback; a memory agent accumulates conditional cases and evidence without parameter updates | [Paper](https://arxiv.org/abs/2612.05284) |
