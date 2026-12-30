@@ -1,0 +1,1877 @@
+{
+  "checked_on": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "scope": "Initial 103 additions: paper metadata, full text, and new author repository/project links. HTTP success is not a reproducibility claim.",
+  "requests": 267,
+  "results": [
+    {
+      "kind": "link",
+      "url": "https://ai-nuts.github.io/self-shot/",
+      "status": 200,
+      "final_url": "https://ai-nuts.github.io/self-shot/",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents"
+    },
+    {
+      "kind": "link",
+      "url": "https://apple-aiml-research.github.io/ml-amp/",
+      "status": 200,
+      "final_url": "https://apple-aiml-research.github.io/ml-amp/",
+      "title": "On Agentic Manipulation Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2404.10220",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2404.10220",
+      "title": "Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2410.06237",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2410.06237",
+      "title": "BUMBLE: Unifying Reasoning and Acting with Vision-Language Models for Building-wide Mobile Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2603.11558",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2603.11558",
+      "title": "RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2606.19980",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2606.19980",
+      "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2607.16636",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2607.16636",
+      "title": "PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2608.16889",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2608.16889",
+      "title": "Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.19138",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.19138",
+      "title": "In-Context Robot Learning with VLM Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.24526",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.24526",
+      "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.26499",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.26499",
+      "title": "Generalizing Manipulation Skills with a Local Coding Agent"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.29394",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.29394",
+      "title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.38078",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.38078",
+      "title": "MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.38982",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.38982",
+      "title": "SimEX: Simulation-Integrated Robotics AutoResearch"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.39018",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.39018",
+      "title": "Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2609.39304",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2609.39304",
+      "title": "Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2610.01939",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.01939",
+      "title": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2610.04929",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.04929",
+      "title": "RobotUse: Allocating Computation, Context, and Decisions"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2610.06306",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.06306",
+      "title": "Inspect Robots: Evaluating the Capabilities and Safety of Embodied AI"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2610.18792",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.18792",
+      "title": "SEAR: Self-Evolving Agentic Robotics"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2610.22496",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.22496",
+      "title": "Scaling Online Exploration for Robot Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2610.23479",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2610.23479",
+      "title": "HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.06881",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.06881",
+      "title": "VABAR: A Variational Automation Benchmark for Agentic Robotics"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.09892",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.09892",
+      "title": "On Agentic Manipulation Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.12177",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.12177",
+      "title": "Embodied First Exam"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.21099",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.21099",
+      "title": "ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.34778",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.34778",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.37041",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.37041",
+      "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2611.40988",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2611.40988",
+      "title": "Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.03264",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.03264",
+      "title": "Situated Learning: Grounding Actions in Task Context"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.05002",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.05002",
+      "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.07934",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.07934",
+      "title": "Cl\\'eo: From Robot-Use To Robot-Dev Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.08595",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.08595",
+      "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.12064",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.12064",
+      "title": "RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.13580",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.13580",
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.15093",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.15093",
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.16356",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.16356",
+      "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.16912",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.16912",
+      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.17848",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.17848",
+      "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.18131",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.18131",
+      "title": "VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.18284",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.18284",
+      "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.18668",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.18668",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.19034",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.19034",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.19475",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.19475",
+      "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.19550",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.19550",
+      "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.19868",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.19868",
+      "title": "Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.20074",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.20074",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.20083",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.20083",
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.20497",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.20497",
+      "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.20788",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.20788",
+      "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.20904",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.20904",
+      "title": "RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.20951",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.20951",
+      "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.21816",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.21816",
+      "title": "Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22108",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22108",
+      "title": "Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22178",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22178",
+      "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22199",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22199",
+      "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22771",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22771",
+      "title": "LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22791",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22791",
+      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22936",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22936",
+      "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.22959",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.22959",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.23648",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.23648",
+      "title": "SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.24235",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.24235",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.24612",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.24612",
+      "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.24939",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.24939",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.25287",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.25287",
+      "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.25417",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.25417",
+      "title": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.26114",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.26114",
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.26417",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.26417",
+      "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.26639",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.26639",
+      "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.26902",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.26902",
+      "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.27471",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.27471",
+      "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.27860",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.27860",
+      "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.27944",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.27944",
+      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.28344",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.28344",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.28879",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.29072",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.30130",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.30130",
+      "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.30218",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.30218",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.30328",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.30328",
+      "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.31068",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.31068",
+      "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.31345",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.31854",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.31854",
+      "title": "MXI-RoboICL: Geometry-Aware Embodied In-Context Learning"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.32891",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.32891",
+      "title": "InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.32974",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.32974",
+      "title": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.34071",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.34071",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.34244",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.34244",
+      "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.34811",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.34811",
+      "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.35204",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.35204",
+      "title": "HoloAgent-1 Technical Report"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.35234",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.35234",
+      "title": "Keep Moving, Robot"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.35284",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.35284",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.35449",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.35449",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.35965",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.35965",
+      "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.36158",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.36158",
+      "title": "LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.36163",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.36163",
+      "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.36391",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.36391",
+      "title": "ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.36513",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.36513",
+      "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.36946",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.36946",
+      "title": "VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.37035",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.37035",
+      "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.37123",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.37123",
+      "title": "Linker-DREAM: Drafted Reference keyframes for Embodied Action Mapping"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.37225",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.37225",
+      "title": "Agentic Robotic Ultrasound with an LLM Coding Agent"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.37328",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.37328",
+      "title": "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.38306",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.38306",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.38661",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.38661",
+      "title": "What Makes a Good Harness for Robot-Use Agents?"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.39739",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.39739",
+      "title": "The Harness: One Agent Harness for Anything that Acts"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40243",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40243",
+      "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40330",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40330",
+      "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40532",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40532",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40549",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40549",
+      "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40577",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40577",
+      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40608",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40608",
+      "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.40783",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.40783",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.41181",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41181",
+      "title": "When Should Robot-Use Agents Forget?"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.41331",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41331",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.41434",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41434",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.41437",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.42300",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.42300",
+      "title": "DexHarness: Harness Learning for Dexterous Manipulation"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.42946",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.42946",
+      "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.43061",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.43061",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.45193",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.45193",
+      "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.45317",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.45317",
+      "title": "$\\eta_0$-RL Towards General Embodied Intelligence"
+    },
+    {
+      "kind": "abs",
+      "url": "https://arxiv.org/abs/2612.45377",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2612.45377",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2404.10220",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2404.10220",
+      "title": "Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2410.06237",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2410.06237",
+      "title": "BUMBLE: Unifying Reasoning and Acting withVision-Language Models for Building-wide Mobile Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2603.11558",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2603.11558",
+      "title": "RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2606.19980",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2606.19980",
+      "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2607.16636",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2607.16636",
+      "title": "PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2608.16889",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2608.16889",
+      "title": "Don’t Drop the Baton: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-Aware Memory"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.19138",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.19138",
+      "title": "1 Introduction"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.26499",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.26499",
+      "title": "Generalizing Manipulation Skills with a Local Coding Agent"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.29394",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.29394",
+      "title": "RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.38078",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.38078",
+      "title": "MotorMind: Scaffolding GeneralVision Language Models for Zero-Shot Robot Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.38982",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.38982",
+      "title": "SimEX: Simulation-Integrated Robotics AutoResearch"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.39018",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.39018",
+      "title": "Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2609.39304",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2609.39304",
+      "title": "Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2610.04929",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2610.04929",
+      "title": "RobotUse: Allocating Computation, Context, and Decisions"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2610.18792",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2610.18792",
+      "title": "SEAR: Self-Evolving Agentic Robotics"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2610.22496",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2610.22496",
+      "title": "Scaling Online Exploration for Robot Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2610.23479",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2610.23479",
+      "title": "HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2611.09892",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2611.09892",
+      "title": "On Agentic Manipulation Policies"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2611.21099",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2611.21099",
+      "title": "ForceHarness: Turning Force into Action and Physicsfor Frozen Frontier Models"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2611.34778",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2611.34778",
+      "title": "Toward Agentic Robotics:A Large-Scale Study of Harness Design for Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2611.40988",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2611.40988",
+      "title": "Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.03264",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.03264",
+      "title": "Situated Learning: Grounding Actions in Task Context"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.05002",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.05002",
+      "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.08595",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.08595",
+      "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.13580",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.13580",
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.15093",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.15093",
+      "title": "RoboLive: Real-Time Robot Manipulation withVision Language Models through Latent Grounding"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.16356",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.16356",
+      "title": "Unified-RUA: Unifying Multimodal Reasoning andContinuous Trajectory Generation in a Robot-Use Agent"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.17172",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.17848",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.17848",
+      "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.18131",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.18131",
+      "title": "1Introduction"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.18284",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.18284",
+      "title": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.18627",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.18668",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.18668",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.19034",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.19034",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.19475",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.19475",
+      "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.19550",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.19550",
+      "title": "DemoEvo : Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.20074",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.20074",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.20083",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.20083",
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.20497",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.20497",
+      "title": "1Overview of the Nav-RUA Robot-Use Agent architecture. A single frozen VLM (DeepSeek-V4.1-Flash, decoupled via ProviderGateway) routes intents into four composable navigation skills sharing one Unified Agent Harness and a central Persistent Scene Atlas (map_memory.db). Spatial knowledge fused during mapping or exploration is persisted in the canonical start_baselink frame and directly reused by downstream recall and navigation skills over a fixed MCP server (mcp_vlnce)."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.20788",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.20788",
+      "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.20904",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.20904",
+      "title": "RTGR: Request, Teach, Ground, and Reuse forAgentic Robot Skill Learning through Kinesthetic Teaching"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.21816",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.21816",
+      "title": "Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22108",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22108",
+      "title": "Auto-Insert: A Code-as-Policies Frameworkfor Contact-Rich Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22178",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22178",
+      "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22199",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22199",
+      "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22771",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22771",
+      "title": "LinkAgent 1.0: Bridging Continuous Human–Robot Interaction and Long-Horizon Embodied Task Execution"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22791",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22791",
+      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22936",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22936",
+      "title": "PRIORA: Integrating Multimodal Reasoning andLearned Action Priors for Generalist Robot Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.22959",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.22959",
+      "title": "1AtomHarness keeps the robustness of robot-use agents (RUAs) at a fraction of their LLM cost. Left: on a LIBERO-PRO episode that the frozen VLA alone fails, AtomHarness succeeds by assigning each atom to the harness (blue) or to the VLA (orange) and verifying the goal (green). Right: on LIBERO-PRO, AtomHarness reaches a success rate comparable to Harness VLA with 7 × fewer LLM calls and 80 × fewer input tokens."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.23648",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.23648",
+      "title": "SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.24235",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.24235",
+      "title": "ARISE: Rehearsing Robot Actions with aSelf-Evolving Stage-Structured Skill Tree"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.24612",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.24612",
+      "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.24939",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.24939",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.25417",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.25417",
+      "title": "SkillGEM: Agentic Skill Discovery through Action–Effect Mining– A Case Study on Real-World Robot Garment Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.26417",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.26417",
+      "title": "1Introduction"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.26639",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.26639",
+      "title": "Explicit Intelligence: Scaling Real-Time and Closed-LoopCode-as-Policies for Robot Deployments"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.26902",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.26902",
+      "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.27471",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.27471",
+      "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.27860",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.27860",
+      "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.27944",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.27944",
+      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.28344",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.28344",
+      "title": "GrimoDex:How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.28879",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.28879",
+      "title": "Native-RUA: Learning to Use RobotsBeyond Action Policies"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.29072",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.30130",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.30130",
+      "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.30218",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.30218",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.30328",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.30328",
+      "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.31068",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.31068",
+      "title": "From Episodic to Continual Robot-Use Agentsfor Long-Horizon Mobile Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.31345",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.31345",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.31854",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.31854",
+      "title": "MXI-RoboICL: Geometry-Aware Embodied In-Context Learning"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.32891",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.32891",
+      "title": "InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.32974",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.32974",
+      "title": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.34244",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.34244",
+      "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.34811",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.34811",
+      "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.35204",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.35204",
+      "title": "HoloAgent-1 Technical Report"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.35234",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.35234",
+      "title": "1Keeping the robot in motion. (a) Schematic of VLM inference and robot execution over six turns. The poses show the first two motions. Forecasts are numbered for the next turn. (b) Measured end-effector speed on LIBERO-Object ( , ), task 0, trial 15. Shading marks idle control steps under our synchronous baseline. (c) Mean episode time over all trials and success rate (SR) on three benchmarks ( , ). Arrows show the speedup over the baseline."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.35284",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.35284",
+      "title": "Autonomous Agentic Learning of Manipulation Skillsfrom a Single Teleoperation Demonstration"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.35449",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.35449",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.35965",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.35965",
+      "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge What Forms Can Scaling Take in Embodied AI?"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.36158",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.36158",
+      "title": "LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.36163",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.36163",
+      "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.36391",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.36391",
+      "title": "ForceDuplex: Full-Duplex Force-Aware RobotAgents that Listen, Feel and Revise While Acting"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.36513",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.36513",
+      "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptationfor Laboratory Robotics"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.36946",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.36946",
+      "title": "VSAP: Visual Servoing as Policies —Agentic Design for Real-Time Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.37035",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.37035",
+      "title": "1TouchICL for contact-rich manipulation. In prior tactile RUAs (top left), rule-based segmentation can miss brief contacts, short fixed action chunks require frequent VLM calls, and static skills cannot improve across trials. TouchICL segments demonstrations around contact transitions (blue), adapts action granularity from approach to alignment (purple), and combines mid-chunk tactile interruption with skills refined through offline reflection (green). The right panels summarize simulation and real-world results. OpenViTac uses the 11-task mean. The bottom row shows TouchICL backing off during simulated USB insertion and realigning a gear on the RealMan robotic arm."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.37123",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.37123",
+      "title": "Linker-DREAM:Drafted Reference keyframes for Embodied Action Mapping"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.37225",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.37225",
+      "title": "Agentic Robotic Ultrasound with an LLM Coding Agent"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.38306",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.38306",
+      "title": "1A world model of its own. To insert a test tube, WorldRUA rehearses the move in a world model it builds itself: precise where the gripper will touch next, rough elsewhere, and inferred where no camera has seen (top left). The model grows one look at a time, each adding only what the next step needs (top right; blue: precise, grey points: rough). Bottom: what it buys in success, precision, and time."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.38661",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.38661",
+      "title": "1GPT-6.1 Sol achieved similar success rates in Robo-Pi and Codex at high reasoning effort. (a) Overall rates cover 481 EFE Standard core tasks. The radar chart includes suites with at least 20 matched tasks. (b) At medium effort, Sol solved 26 of 79 tasks in Robo-Pi and 26 in Codex, with 17 in common. Of the four harnesses, only Robo-Pi had both lower mean API cost and shorter mean delay than Codex (green region)."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.39739",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.39739",
+      "title": "The Harness: One Agent Harness for Anything that Acts"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.40330",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.40330",
+      "title": "STARS∗: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.40549",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.40549",
+      "title": "LoopRUA: A Self-Improving Robot-Use Agent:the Winning Solution to PhyRC 2027 Phase 1"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.40577",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.40577",
+      "title": "Coding Agents as Task Compilers:From Specifications to State-Centric Visual Control Specialists"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.40608",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.40608",
+      "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.40783",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.40783",
+      "title": "Obs2Act: Co-Evolving Reusable Tools andTask Experience from Structured Execution Feedback"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.41181",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.41181",
+      "title": "When Should Robot-Use Agents Forget?"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.41331",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.41331",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.41434",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.41434",
+      "title": "1Real-robot tasks performed by ProDigi on Proception 1. Each row shows one successful trial from start (left) to end (right)."
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.41437",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.41437",
+      "title": "1 Introduction"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.42300",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.42300",
+      "title": "DexHarness: Harness Learning for Dexterous Manipulation"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.42946",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.42946",
+      "title": "CRANE: Training-Free Robot Manipulationwith a VLM Agent, One Wrist Camera,and One Demonstration per Object"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.43061",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.43061",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worldsto Recursively Improve Themselves"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.45317",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.45317",
+      "title": "𝜼_𝟎-RLTowards General Embodied Intelligence"
+    },
+    {
+      "kind": "full",
+      "url": "https://arxiv.org/html/2612.45377",
+      "status": 200,
+      "final_url": "https://arxiv.org/html/2612.45377",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents"
+    },
+    {
+      "kind": "link",
+      "url": "https://auro-rua.github.io/",
+      "status": 200,
+      "final_url": "https://auro-rua.github.io/",
+      "title": "AuroRUA — A generalist robot-use agent"
+    },
+    {
+      "kind": "link",
+      "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+      "status": 200,
+      "final_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/BinceQu/RoboHarness",
+      "status": 200,
+      "final_url": "https://github.com/BinceQu/RoboHarness",
+      "title": "GitHub - BinceQu/RoboHarness: A robotic harness that gives LLM agents a visual-geometric control panel so that they can directly understand and invoke embodied tasks. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
+      "status": 200,
+      "final_url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
+      "title": "GitHub - DAGroup-PKU/PyRUA-Lean: Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/DataArcTech/Bayesian-RUA",
+      "status": 200,
+      "final_url": "https://github.com/DataArcTech/Bayesian-RUA",
+      "title": "GitHub - DataArcTech/Bayesian-RUA: Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/EvolvingLMMs-Lab/the-harness",
+      "status": 200,
+      "final_url": "https://github.com/EvolvingLMMs-Lab/the-harness",
+      "title": "GitHub - EvolvingLMMs-Lab/the-harness: An autonomous agent that lives and grows with you. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/HCPLab-SYSU/CIFP",
+      "status": 200,
+      "final_url": "https://github.com/HCPLab-SYSU/CIFP",
+      "title": "GitHub - HCPLab-SYSU/CIFP · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/Harbara-Ai/ManipISA",
+      "status": 200,
+      "final_url": "https://github.com/Harbara-Ai/ManipISA",
+      "title": "GitHub - Harbara-Ai/ManipISA: ManipISA: explicit action instructions and measured execution for low-cost robot-use agents. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/HexaFuture/HexaShell",
+      "status": 200,
+      "final_url": "https://github.com/HexaFuture/HexaShell",
+      "title": "GitHub - HexaFuture/HexaShell: HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/HorizonRobotics/HoloAgent",
+      "status": 200,
+      "final_url": "https://github.com/HorizonRobotics/HoloAgent",
+      "title": "GitHub - HorizonRobotics/HoloAgent: A unified, agentic system for general-purpose robots, enabling multi-modal perception, mapping and localization, and autonomous mobility and manipulation, with intelligent interaction with users. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/LongShine-AI-Research/LongRua-Mech",
+      "status": 200,
+      "final_url": "https://github.com/LongShine-AI-Research/LongRua-Mech",
+      "title": "GitHub - LongShine-AI-Research/LongRua-Mech · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/NVlabs/ASPIRE",
+      "status": 200,
+      "final_url": "https://github.com/NVlabs/ASPIRE",
+      "title": "GitHub - NVlabs/ASPIRE: ASPIRE: Agentic /Skills Discovery for Robotics · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/NVlabs/ENPIRE",
+      "status": 200,
+      "final_url": "https://github.com/NVlabs/ENPIRE",
+      "title": "GitHub - NVlabs/ENPIRE: ENPIRE is an agentic framework that allows AI coding agents to autonomously self-improve real-world robot policies through closed-loop physical trial, error, and evolution · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/PhyAgentOS/PhyAgentOS-core",
+      "status": 200,
+      "final_url": "https://github.com/PhyAgentOS/PhyAgentOS-core",
+      "title": "GitHub - PhyAgentOS/PhyAgentOS-core: PhyAgentOS is a Recursive Self-Improving (RSI)  physical agent operating system that enables agents to recursively self-improve through agentic workflows. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/Proception-AI/pro-digi",
+      "status": 200,
+      "final_url": "https://github.com/Proception-AI/pro-digi",
+      "title": "GitHub - Proception-AI/pro-digi · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/RLinf/APXinf-robo",
+      "status": 200,
+      "final_url": "https://github.com/RLinf/APXinf-robo",
+      "title": "GitHub - RLinf/APXinf-robo · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1",
+      "status": 200,
+      "final_url": "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1",
+      "title": "GitHub - RLinf/RLinf at reproduce/rua-r1 · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/RLinf/RUABench",
+      "status": 200,
+      "final_url": "https://github.com/RLinf/RUABench",
+      "title": "GitHub - RLinf/RUABench · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/RoboClaw-Robotics/RoboClaw",
+      "status": 200,
+      "final_url": "https://github.com/RoboClaw-Robotics/RoboClaw",
+      "title": "GitHub - RoboClaw-Robotics/RoboClaw · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/Stanford-TML/homebody",
+      "status": 200,
+      "final_url": "https://github.com/Stanford-TML/homebody",
+      "title": "GitHub - Stanford-TML/homebody: A Humanoid That Explores, Remembers, and Acts on Its Own · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/StellarEdge-AI/Auriga-Atom",
+      "status": 200,
+      "final_url": "https://github.com/StellarEdge-AI/Auriga-Atom",
+      "title": "GitHub - StellarEdge-AI/Auriga-Atom · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/UT-Austin-RobIn/BUMBLE",
+      "status": 200,
+      "final_url": "https://github.com/UT-Austin-RobIn/BUMBLE",
+      "title": "GitHub - UT-Austin-RobIn/BUMBLE · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/X-Square-Robot/xr-harness",
+      "status": 200,
+      "final_url": "https://github.com/X-Square-Robot/xr-harness",
+      "title": "GitHub - X-Square-Robot/xr-harness · GitHub"
+    },
+    {
+      "kind": "discovery",
+      "url": "https://github.com/benchflow-ai/awesome-embodied-agents",
+      "status": 200,
+      "final_url": "https://github.com/benchflow-ai/awesome-embodied-agents",
+      "title": "GitHub - benchflow-ai/awesome-embodied-agents: A curated, annotated list of agents that act in the physical world: robot harnesses for coding agents, robot models, world models, benchmarks, simulators and datasets. Maintained by BenchFlow. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/boss-server-ops/LiveRUA",
+      "status": 200,
+      "final_url": "https://github.com/boss-server-ops/LiveRUA",
+      "title": "GitHub - boss-server-ops/LiveRUA: LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents (arXiv:2612.34811) · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/cheng-haha/GPT-Policy",
+      "status": 200,
+      "final_url": "https://github.com/cheng-haha/GPT-Policy",
+      "title": "GitHub - cheng-haha/GPT-Policy: GPT-Policy: In-Context Robot Learning with VLM Agents · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/czg1225/PEAR-Go",
+      "status": 200,
+      "final_url": "https://github.com/czg1225/PEAR-Go",
+      "title": "GitHub - czg1225/PEAR-Go: PEAR-Go: Learning to Use Robots Efficiently · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/dexmal/Auto-Insert",
+      "status": 200,
+      "final_url": "https://github.com/dexmal/Auto-Insert",
+      "title": "GitHub - dexmal/Auto-Insert: A Python task template and experiment harness for coding agents to develop and evaluate stereo-guided robotic pick-and-insert programs. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/hbhuiyou/TempoPlan",
+      "status": 200,
+      "final_url": "https://github.com/hbhuiyou/TempoPlan",
+      "title": "GitHub - hbhuiyou/TempoPlan · GitHub"
+    },
+    {
+      "kind": "discovery",
+      "url": "https://github.com/hushuguo/Awesome-RUA",
+      "status": 200,
+      "final_url": "https://github.com/hushuguo/Awesome-RUA",
+      "title": "GitHub - hushuguo/Awesome-RUA: A curated list of papers, blogs, benchmarks, and open-source projects on robot-use agents (RUAs). · GitHub"
+    },
+    {
+      "kind": "discovery",
+      "url": "https://github.com/iPPLab/embodied-ai-daily-papers",
+      "status": 200,
+      "final_url": "https://github.com/iPPLab/embodied-ai-daily-papers",
+      "title": "GitHub - iPPLab/embodied-ai-daily-papers: Embodied AI Daily Papers public website · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/mll-lab-nu/embodied-first-exam",
+      "status": 200,
+      "final_url": "https://github.com/mll-lab-nu/embodied-first-exam",
+      "title": "GitHub - mll-lab-nu/embodied-first-exam: An agentic robotics benchmark for coding agents: 1,156 robot tasks in 35 suites on 47 robots, each answered with a program and verified in a separate sandbox. Runs on Harbor. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/robocurve/inspect-robots",
+      "status": 200,
+      "final_url": "https://github.com/robocurve/inspect-robots",
+      "title": "GitHub - robocurve/inspect-robots: Open source evals for physical AI. Run any LLM/VLA on any arm/humanoid against any real/sim benchmark. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/robota-ai/robota",
+      "status": 200,
+      "final_url": "https://github.com/robota-ai/robota",
+      "title": "GitHub - robota-ai/robota: Robota · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/robotuse-team/RobotUse",
+      "status": 200,
+      "final_url": "https://github.com/robotuse-team/RobotUse",
+      "title": "GitHub - robotuse-team/RobotUse: A robot agent harness for visual action selection, subagent context management, and learning from execution through persistent playbooks. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/stacx-lab/kinex",
+      "status": 200,
+      "final_url": "https://github.com/stacx-lab/kinex",
+      "title": "GitHub - stacx-lab/kinex · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/sunnyraj10411/CRANE",
+      "status": 200,
+      "final_url": "https://github.com/sunnyraj10411/CRANE",
+      "title": "GitHub - sunnyraj10411/CRANE · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/terminalworld/OpenRUA",
+      "status": 200,
+      "final_url": "https://github.com/terminalworld/OpenRUA",
+      "title": "GitHub - terminalworld/OpenRUA: [ICLR 2027] OpenRUA: Robot-Use Agent Harness via ROS 2. The first vibe roboting project: turn your robot into a coding workspace, out of the box with no VLA or training. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://github.com/worldEngineDev/WEDex-Harness",
+      "status": 200,
+      "final_url": "https://github.com/worldEngineDev/WEDex-Harness",
+      "title": "GitHub - worldEngineDev/WEDex-Harness: Agent harness that lets frontier models (GPT, Claude, Gemini) control a bimanual robot with five-fingered hands, on real hardware or in MuJoCo. The harness behind the WEDex benchmark. · GitHub"
+    },
+    {
+      "kind": "link",
+      "url": "https://krafton.ai/blog/dexharness/",
+      "status": 200,
+      "final_url": "https://krafton.ai/blog/dexharness/",
+      "title": "DexHarness | KRAFTON AI"
+    },
+    {
+      "kind": "link",
+      "url": "https://wuro-ai.github.io/WorldRUA/",
+      "status": 200,
+      "final_url": "https://wuro-ai.github.io/WorldRUA/",
+      "title": "WorldRUA: One hand holds. The other looks."
+    }
+  ]
+}
